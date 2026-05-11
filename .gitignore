@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+
+# macOS files
+.DS_Store
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# VS Code settings
+.vscode/
